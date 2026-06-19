@@ -95,7 +95,7 @@
     "jsonrepair": "^3.13.3",
     "monaco-editor": "^0.55.1",
     "motion": "^12.38.0",
-    "nodemailer": "^8.0.4",
+    "nodemailer": "^9.0.1",
     "pg": "^8.20.0",
     "puppeteer-core": "^24.40.0",
     "qrcode.react": "^4.2.0",
